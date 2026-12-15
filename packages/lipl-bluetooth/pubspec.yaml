@@ -3,10 +3,10 @@ description: Scan for TV devices and write a part to them
 repository: https://github.com/paulusminus/lipl-control/
 publish_to: "none"
 
-version: 1.13.24
+version: 1.13.25
 
 environment:
-  sdk: ^3.14.0
+  sdk: ^3.14.3
 resolution: workspace
 
 dependencies:
